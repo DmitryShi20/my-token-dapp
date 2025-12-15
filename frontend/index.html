@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Token Transfer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>💰 Simple Token Transfer</h1>
+        
+        <div class="wallet-info">
+            <button id="connectBtn">🔗 Подключить MetaMask</button>
+            <div id="accountInfo" class="hidden">
+                <p><strong>Аккаунт:</strong> <span id="accountAddress"></span></p>
+                <p><strong>Баланс токенов:</strong> <span id="balance">0</span> STK</p>
+            </div>
+        </div>
+
+        <div id="transferForm" class="hidden">
+            <h3>📤 Перевод токенов</h3>
+            <input type="text" id="recipient" placeholder="Адрес получателя (0x...)" class="input-field">
+            <input type="number" id="amount" placeholder="Количество STK" class="input-field">
+            <button id="transferBtn">🚀 Отправить</button>
+        </div>
+
+        <div id="transactionStatus"></div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/ethers/6.11.0/ethers.umd.min.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
